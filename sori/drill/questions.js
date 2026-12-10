@@ -12,7 +12,7 @@ export const questions = [
     "articles": [
       9
     ],
-    "reason": "At the end of a syllable, ㅅ ㅌ ㅊ ㅈ are said ㄷ."
+    "reason": "At the end of a syllable, ㅅ ㅌ ㅊ ㅈ ㅆ are said ㄷ."
   },
   {
     "word": "들어가다",
@@ -26,7 +26,7 @@ export const questions = [
     "articles": [
       13
     ],
-    "reason": "Before a vowel, a final moves over and starts the next syllable."
+    "reason": "Before a vowel, a final moves over and starts the next syllable. Two don't: ㅇ stays where it is, and ㅎ goes silent."
   },
   {
     "word": "먹다",
