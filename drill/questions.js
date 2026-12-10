@@ -75,7 +75,7 @@ export const questions = [
     "answer": "fold",
     "line": "A‑9 offsuit is two kickers short of opening from under the gun; the last ones in are A‑10 suited and A‑J offsuit.",
     "size": "Raise to 4 big blinds when you're in.",
-    "rule": "Fold the rest from up front: weak aces and small cards lose to the hands that call or raise behind you.",
+    "rule": "Fold the rest from up front: they lose too often to the hands that call or raise behind you.",
     "words": [
       {
         "word": "UTG",
@@ -174,7 +174,7 @@ export const questions = [
       }
     ],
     "answer": "raise",
-    "line": "A‑J offsuit opens from the button; the last ones in are A‑2 suited and A‑2 offsuit.",
+    "line": "A‑J offsuit opens from the button; every ace is in, suited or offsuit.",
     "size": "Raise to 4 big blinds when you're in.",
     "rule": "The button opens the most hands: only the blinds are left. Raise to 4 big blinds, or 3 big blinds at a tighter table.",
     "words": [
@@ -390,7 +390,7 @@ export const questions = [
     "answer": "fold",
     "line": "Q‑8 offsuit: no offsuit queen raises over one limper; the suited ones go down to Q‑10 suited.",
     "size": "Raise to 5 big blinds when you're in: 4 big blinds, plus 1 big blind for the limper.",
-    "rule": "Fold weak offsuit hands: in a crowd they make second-best pairs.",
+    "rule": "Fold the rest: in a crowd they make second-best pairs.",
     "words": [
       {
         "word": "Cutoff",
@@ -598,9 +598,9 @@ export const questions = [
       }
     ],
     "answer": "call",
-    "line": "77 calls the cutoff open; the last one in is 22. 10‑10 and better 3-bet.",
-    "size": "3-bet to 9 big blinds: three times the 3 big blinds open.",
-    "rule": "Call with pairs and suited hands that play well after the flop.",
+    "line": "7‑7 calls the cutoff open; the last one in is 2‑2. 10‑10 and better 3-bet.",
+    "size": "3-bet to 9 big blinds: three times the 3-big-blind open.",
+    "rule": "Call with pairs and the other hands that play well after the flop.",
     "words": [
       {
         "word": "Button",
@@ -621,14 +621,14 @@ export const questions = [
     ],
     "moreWords": [
       {
-        "word": "Suited",
-        "definition": "Two cards of the same suit, written with an s: AKs."
+        "word": "Blinds",
+        "definition": "The two forced bets posted before the cards are dealt, by the two seats left of the button. They give everyone something to win."
       }
     ]
   },
   {
     "chapter": "A raise and callers",
-    "spot": "Button vs under the gun open + 1 · 100 big blinds",
+    "spot": "Button vs under-the-gun open and 1 caller · 100 big blinds",
     "prompt": "Under the gun raises to 3 big blinds and one player calls. Squeeze or fold?",
     "pot": "7.5 big blinds",
     "action": "The first player raises to 3 big blinds. The second player folds. The third player folds. The fourth player folds. The fifth player folds. The sixth player matches the raise to 3 big blinds.",
@@ -699,21 +699,21 @@ export const questions = [
       }
     ],
     "answer": "raise",
-    "line": "Q‑Q is the last pair that squeezes the under the gun open and caller; J‑J, one pair lower, is a judgement call this card doesn't cover.",
+    "line": "Q‑Q is the last pair that squeezes the under-the-gun open and caller; J‑J, one pair lower, is a judgement call the published charts leave open.",
     "size": "12 big blinds: three opens, plus one for the caller.",
-    "rule": "Squeeze pairs Q‑Q and up and A‑K, and small suited aces as a bluff: three times the open plus one more for each caller.",
+    "rule": "Squeeze pairs Q‑Q and up and A‑K, and small suited aces as a bluff: three times the open, plus one more open for each caller.",
     "words": [
       {
         "word": "Button",
         "definition": "The seat that acts last after the flop. A disc marks it and moves one seat to the left each hand."
       },
       {
-        "word": "UTG",
-        "definition": "Under the gun: the first seat to act before the flop, left of the big blind. It has the most players behind it, so it plays the fewest hands."
-      },
-      {
         "word": "Big blind",
         "definition": "The seat left of the small blind. It posts the full forced bet, and sizes are counted in big blinds: 3bb is three of them."
+      },
+      {
+        "word": "UTG",
+        "definition": "Under the gun: the first seat to act before the flop, left of the big blind. It has the most players behind it, so it plays the fewest hands."
       },
       {
         "word": "Squeeze",
@@ -721,6 +721,10 @@ export const questions = [
       }
     ],
     "moreWords": [
+      {
+        "word": "Blinds",
+        "definition": "The two forced bets posted before the cards are dealt, by the two seats left of the button. They give everyone something to win."
+      },
       {
         "word": "Suited",
         "definition": "Two cards of the same suit, written with an s: AKs."
@@ -805,7 +809,7 @@ export const questions = [
     ],
     "answer": "fold",
     "line": "K‑8 offsuit is three kickers short of 3-betting the button open; the last ones in are K‑9 suited and K‑J offsuit.",
-    "size": "3-bet to 12 big blinds: four times the 3 big blinds open, out of position.",
+    "size": "3-bet to 12 big blinds: four times the 3-big-blind open, out of position.",
     "rule": "Fold the rest: calling from the small blind leaves you out of position with the big blind behind.",
     "words": [
       {
@@ -837,6 +841,10 @@ export const questions = [
       {
         "word": "Suited",
         "definition": "Two cards of the same suit, written with an s: AKs."
+      },
+      {
+        "word": "Blinds",
+        "definition": "The two forced bets posted before the cards are dealt, by the two seats left of the button. They give everyone something to win."
       },
       {
         "word": "Out of position",
