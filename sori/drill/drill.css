@@ -100,3 +100,14 @@ button:focus-visible, [tabindex="-1"]:focus-visible { outline: 2px solid current
   .title-break { display: none; }
   .intro p { max-width: 36ch; margin-top: .65rem; }
 }
+
+/* The store link shares the navigation row. Keep the exercise first on small screens. */
+nav.entry, .entry-actions { display:flex; flex-wrap:wrap; align-items:center; gap:4px 12px; }
+.entry-actions { margin-inline-start:auto; }
+.entry-actions a { display:inline-flex; align-items:center; min-height:44px; font-size:0.87rem; }
+.entry-actions .early-store, .top .early-store { font-size:0.87rem; font-weight:650; text-decoration:underline;
+  text-underline-offset:0.22em; display:inline-flex; align-items:center; min-height:44px; }
+@media (max-width:390px) {
+  nav.entry, .entry-actions { gap:0 8px; }
+  .entry-actions a, .entry-actions .early-store { font-size:0.8rem; }
+}

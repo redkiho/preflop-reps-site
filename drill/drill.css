@@ -218,3 +218,54 @@ dd { margin: 0 0 10px; color: var(--muted); }
 @media (max-width: 22.5rem) {
   .table::before { padding-top: 86%; }
 }
+
+/* The store link shares the navigation row. Keep the exercise first on small screens. */
+nav.entry, .entry-actions { display:flex; flex-wrap:wrap; align-items:center; gap:4px 12px; }
+.entry-actions { margin-inline-start:auto; }
+.entry-actions a { display:inline-flex; align-items:center; min-height:44px; font-size:0.87rem; }
+.entry-actions .early-store, .top .early-store { font-size:0.87rem; font-weight:650; text-decoration:underline;
+  text-underline-offset:0.22em; display:inline-flex; align-items:center; min-height:44px; }
+@media (max-width:390px) {
+  nav.entry, .entry-actions { gap:0 8px; }
+  .entry-actions a, .entry-actions .early-store { font-size:0.8rem; }
+}
+/* Show the first hand and its two choices together. The result and explanations keep their full text. */
+main.drill { padding-top: 12px; }
+.drill nav.entry { margin-bottom: 14px; padding-bottom: 6px; }
+.drill header { display: flex; align-items: center; flex-wrap: wrap; gap: 7px 12px; }
+.drill .mark { order: 1; margin: 0; }
+.drill h1 { font-size: 1.65rem; margin: 0; }
+.drill .sub { order: 2; flex-basis: 100%; margin: 0; }
+.drill .practice { margin-top: 14px; }
+.drill .position { gap: 2px; }
+.drill .spot { margin-top: 4px; }
+.drill #story { margin-bottom: 7px; }
+.drill #story summary { padding-block: 7px; }
+.drill .table { margin: 37px auto 33px; max-width: 320px; }
+.drill .playing-card { height: 62px; width: 48px; font-size: 23px; }
+.drill .practice h2 { margin: 12px 0 9px; font-size: 1.22rem; }
+.drill .options { display: flex; flex-wrap: wrap; gap: 8px; }
+.drill .options button { flex: 1 1 auto; padding: 9px 12px; text-align: center; }
+@media (max-width: 600px), (max-height: 820px) {
+  main.drill { padding-top: 4px; }
+  .drill nav.entry { margin: 0 0 8px; padding-bottom: 1px; }
+  .drill h1 { font-size: 1.36rem; }
+  .drill .mark { font-size: .77rem; }
+  .drill .practice { margin-top: 8px; padding: 12px; }
+  .drill .sub { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .drill .table { max-width: 255px; margin-block: 33px; }
+  .drill .practice h2 { margin: 8px 0; font-size: 1.09rem; }
+  .drill .playing-card { height: 56px; width: 42px; font-size: 21px; }
+  .drill .practice .spot { margin: 0; }
+  .drill .options button { padding: 7px; font-size: 1rem; }
+}
+@media(max-width:360px) {
+  main.drill { padding-inline: 10px; }
+  .drill nav.entry { margin-bottom: 5px; }
+  .drill .practice { padding: 9px; margin-top: 5px; }
+  .drill .position { font-size: .855rem; }
+  .drill .practice .spot { font-size: 1rem; }
+  .drill .table { max-width: 194px; }
+  .drill #story { margin-bottom: 4px; }
+  .drill #story summary { padding: 4px 0; }
+}
