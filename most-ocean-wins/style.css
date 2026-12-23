@@ -1,0 +1,30 @@
+/* Most Ocean Wins: cream paper, navy ink and ruled plates, like the charts in the game. */
+:root {
+  color-scheme: light dark;
+  --paper: #f6efdf; --card: #fffbf1; --ink: #1a2f47; --soft: #44566b; --sea: #0b5f79; --rule: #1a2f4733;
+  font-family: ui-serif, "New York", Georgia, serif;
+  font-size: 1.06rem; line-height: 1.55;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --paper: #11202f; --card: #182b3e; --ink: #f3ead6; --soft: #c3cbd2; --sea: #7cc6dc; --rule: #f3ead633; }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--paper); color: var(--ink); }
+main { max-width: 40rem; margin-inline: auto; padding: clamp(1.25rem, 6vw, 3.5rem) 1.1rem; overflow-wrap: break-word; }
+header { display: flex; align-items: center; gap: .9rem; }
+header img { width: 64px; height: 64px; border-radius: 14px; }
+header p { margin: 0; font-weight: 700; font-size: 1.15rem; }
+h1 { margin: 1.1rem 0 0; font-size: clamp(2rem, 8vw, 2.9rem); line-height: 1.12; }
+h2 { margin: 0 0 .4rem; font-size: 1.25rem; line-height: 1.25; }
+h3 { margin: 1rem 0 .15rem; font-size: 1.06rem; }
+p { margin: .6rem 0 0; }
+section { margin-top: 1.1rem; padding: 1.1rem 1.15rem 1.2rem; background: var(--card); border: 1px solid var(--ink); outline: 1px solid var(--rule); outline-offset: -5px; }
+h2 + p, h3 + p { margin-top: 0; }
+ul { margin: .5rem 0 0; padding-left: 1.15rem; }
+li { margin-top: .4rem; }
+.soft { color: var(--soft); }
+a { color: var(--sea); font-weight: 600; text-underline-offset: .2em; }
+a:focus-visible { outline: 3px solid currentColor; outline-offset: .2rem; }
+.button { display: block; margin-top: .9rem; padding: .8rem 1rem; background: var(--ink); color: var(--paper); text-align: center; text-decoration: none; }
+footer { margin-top: 1.6rem; }
+footer a { display: inline-block; padding: .6rem .9rem .6rem 0; }
